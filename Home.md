@@ -46,3 +46,11 @@
     ```
 
     `[.chapter-abstract]` 是指定这一部分内容的 CSS class。
+
+-   文中的插图放在根目录下的 `images` 文件夹中。在文中引用时，直接指定图片的文件名即可，不用带 `images` 前缀，如下：
+
+    ```
+    [[image-id]]
+    .Image Title
+    image::image-filename.jpg[]
+    ```
